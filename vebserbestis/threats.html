@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberLab Dashboard</title>
+  <link rel="stylesheet" href="threats.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="sidebar-header">
+      <div class="nezrin-container">
+        <div class="nezrin-icon">
+          <i class="fa-solid fa-lock"></i>
+        </div>
+        <div>
+          <h2>CyberLab</h2>
+          <p>Security Portal</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="menu">
+      <a href="index.html"><i class="fa-solid fa-wave-square"></i> Dashboard</a>
+      <a href="labinstances.html"><i class="fa-solid fa-terminal"></i> Lab Instances</a>
+      <a href="security.html"><i class="fa-solid fa-shield-halved"></i> Security</a>
+      <a href="threats.html" class="active"><i class="fa-solid fa-triangle-exclamation"></i> Threats</a>
+      <a href="setting.html"><i class="fa-solid fa-gear"></i> Settings</a>
+    </div>
+    
+    <div class="sidebar-footer">
+      <div class="user-container">AD</div>
+      <div>
+        <h3>Admin User</h3>
+        <p>admin@cyberlab.io</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="container">
+
+      <div class="basliq">
+        <div>
+          <h1>Threat Intelligence</h1>
+          <p>Real-time threat detection and analysis</p>
+        </div>
+        <button class="filtrle">Filter Threats</button>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="faiz">99.4% blocked</div>
+          <div class="say">342</div>
+          <div class="kart-ad">Malware</div>
+          <div class="bar">
+            <div class="kart-icliyi"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="faiz">97.7% blocked</div>
+          <div class="say">128</div>
+          <div class="kart-ad">Phishing</div>
+          <div class="bar">
+            <div class="kart-icliyi"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="faiz">100% blocked</div>
+          <div class="say">89</div>
+          <div class="kart-ad">DDoS Attempts</div>
+          <div class="bar">
+            <div class="kart-icliyi"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="faiz">97% blocked</div>
+          <div class="say">67</div>
+          <div class="kart-ad">SQL Injection</div>
+          <div class="bar">
+            <div class="kart-icliyi"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="alt-melumat">
+
+        <div class="cercive-basliq">
+          <h2>Threat Activity Log</h2>
+
+          <div class="cercive-melumat">
+            <div class="cercive-melumat-left">
+              <h3>
+                Brute Force Attack
+                <span class="tag critical">critical</span>
+                <span class="tag blocked">blocked</span>
+              </h3>
+              <p>Source: 198.51.100.42</p>
+              <p>Target: SSH Port 22</p>
+              <p>Attempts: 847</p>
+            </div>
+          </div>
+
+          <div class="cercive-melumat">
+            <div class="cercive-melumat-left">
+              <h3>
+                SQL Injection
+                <span class="tag high">high</span>
+                <span class="tag blocked">blocked</span>
+              </h3>
+              <p>Source: 203.0.113.78</p>
+              <p>Target: Web App API</p>
+              <p>Attempts: 12</p>
+            </div>
+          </div>
+
+          <div class="cercive-melumat">
+            <div class="cercive-melumat-left">
+              <h3>
+                Port Scanning
+                <span class="tag medium">medium</span>
+                <span class="tag monitor">monitored</span>
+              </h3>
+              <p>Source: 192.0.2.156</p>
+              <p>Target: All Ports</p>
+              <p>Attempts: 231</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cercive-basliq">
+          <h2>Top Attackers</h2>
+
+          <div class="hucumcu">
+            <div class="hucumcu-top">
+              <div class="rank">1</div>
+              <div>
+                <h3>198.51.100.42</h3>
+                <p>Russia</p>
+              </div>
+            </div>
+            <p>Attacks: 1247</p>
+            <p class="green">Blocked 100%</p>
+            <div class="xett">
+              <div class="xett-fill"></div>
+            </div>
+          </div>
+
+          <div class="hucumcu">
+            <div class="hucumcu-top">
+              <div class="rank">2</div>
+              <div>
+                <h3>203.0.113.78</h3>
+                <p>China</p>
+              </div>
+            </div>
+            <p>Attacks: 892</p>
+            <p class="green">Blocked 99.8%</p>
+            <div class="xett">
+              <div class="xett-fill"></div>
+            </div>
+          </div>
+        </div>
+
+      </div> </div> </div> <script src="threats.js"></script>
+</body>
+</html>

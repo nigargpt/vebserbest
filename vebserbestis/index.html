@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberLab Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboards.css">
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-box">
+                    <i class="fas fa-shield-halved"></i>
+                </div>
+                <div class="logo-text">
+                    <h2>CyberLab</h2>
+                    <p>Security Portal</p>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active"><i class="fas fa-wave-square"></i> Dashboard</a>
+                <a href="labinstances.html" class="nav-link"><i class="fas fa-chevron-right"></i> Lab Instances</a>
+                <a href="security.html" class="nav-link"><i class="fas fa-shield-virus"></i> Security</a>
+                <a href="threats.html" class="nav-link"><i class="fas fa-exclamation-triangle"></i> Threats</a>
+                <a href="setting.html" class="nav-link"><i class="fas fa-cog"></i> Settings</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="avatar">AD</div>
+                <div class="user-info">
+                    <strong>Admin User</strong>
+                    <span>admin@cyberlab.io</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Dashboard</h1>
+                <p>Real-time monitoring and analytics</p>
+            </header>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="card-top">
+                        <div class="icon-box blue"><i class="fas fa-terminal"></i></div>
+                        <span class="trend">+3</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="value">12</div>
+                        <div class="label">Active Labs</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="card-top">
+                        <div class="icon-box green"><i class="fas fa-shield-alt"></i></div>
+                        <span class="trend">+2%</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="value">94%</div>
+                        <div class="label">Security Score</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="card-top">
+                        <div class="icon-box orange"><i class="fas fa-exclamation-triangle"></i></div>
+                        <span class="trend">+18</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="value">1,247</div>
+                        <div class="label">Threats Blocked</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="card-top">
+                        <div class="icon-box purple"><i class="fas fa-wave-square"></i></div>
+                        <span class="trend">0%</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="value">99.9%</div>
+                        <div class="label">System Uptime</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-section">
+                <h3>Recent Activity</h3>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <i class="fas fa-check-circle success"></i>
+                        <div class="item-text">
+                            <p>Lab Instance #42 started successfully</p>
+                            <span>2 min ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <i class="fas fa-exclamation-triangle warning"></i>
+                        <div class="item-text">
+                            <p>Unusual login attempt detected from IP 192.168.1.45</p>
+                            <span>15 min ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <i class="fas fa-check-circle success"></i>
+                        <div class="item-text">
+                            <p>Security patch deployed to all instances</p>
+                            <span>1 hour ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <i class="fas fa-times-circle danger"></i>
+                        <div class="item-text">
+                            <p>Failed authentication attempt blocked</p>
+                            <span>2 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+   <script src="dashboards.js"></script>
+</body>
+</html>
+
+
+
+

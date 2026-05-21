@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberLab Security Portal</title>
+    <link rel="stylesheet" href="labinstances.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>CyberLab</h1>
+                    <p>Security Portal</p>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-item">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="labinstances.html" class="nav-item active">
+                    <i class="fa-solid fa-terminal"></i>
+                    <span>Lab Instances</span>
+                </a>
+                <a href="security.html" class="nav-item">
+                    <i class="fa-solid fa-shield-cat"></i>
+                    <span>Security</span>
+                </a>
+                <a href="threats.html" class="nav-item">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <span>Threats</span>
+                </a>
+                <a href="setting.html" class="nav-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <div class="header-titles">
+                    <h2>Lab Instances</h2>
+                    <p>Manage your virtual lab environments</p>
+                </div>
+                <button class="btn-new-instance">
+                    <i class="fa-solid fa-plus"></i> New Instance
+                </button>
+            </header>
+
+            <div class="instances-list">
+                
+                <div class="instance-card">
+                    <div class="card-main-info">
+                        <div class="os-icon">
+                            <i class="fa-solid fa-greater-than"></i>_
+                        </div>
+                        <div class="os-details">
+                            <h3>Web Exploitation Lab</h3>
+                            <p>Kali Linux</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card-stats">
+                        <div class="stat-group">
+                            <span class="stat-label">IP Address</span>
+                            <span class="stat-value">192.168.10.50</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Uptime</span>
+                            <span class="stat-value">2d 14h</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">CPU Usage</span>
+                            <span class="stat-value">45%</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Memory</span>
+                            <span class="stat-value">2.1 GB</span>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <span class="status-badge status-running">running</span>
+                        <button class="btn-action btn-stop">
+                            <i class="fa-regular fa-square"></i> Stop
+                        </button>
+                        <button class="btn-icon">
+                            <i class="fa-regular fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="instance-card">
+                    <div class="card-main-info">
+                        <div class="os-icon">
+                            <i class="fa-solid fa-greater-than"></i>_
+                        </div>
+                        <div class="os-details">
+                            <h3>Network Analysis</h3>
+                            <p>Ubuntu Server</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card-stats">
+                        <div class="stat-group">
+                            <span class="stat-label">IP Address</span>
+                            <span class="stat-value">192.168.10.51</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Uptime</span>
+                            <span class="stat-value">5d 8h</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">CPU Usage</span>
+                            <span class="stat-value">23%</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Memory</span>
+                            <span class="stat-value">1.5 GB</span>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <span class="status-badge status-running">running</span>
+                        <button class="btn-action btn-stop">
+                            <i class="fa-regular fa-square"></i> Stop
+                        </button>
+                        <button class="btn-icon">
+                            <i class="fa-regular fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="instance-card">
+                    <div class="card-main-info">
+                        <div class="os-icon">
+                            <i class="fa-solid fa-greater-than"></i>_
+                        </div>
+                        <div class="os-details">
+                            <h3>Malware Sandbox</h3>
+                            <p>Windows 10</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card-stats">
+                        <div class="stat-group">
+                            <span class="stat-label">IP Address</span>
+                            <span class="stat-value">192.168.10.52</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Uptime</span>
+                            <span class="stat-value">-</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">CPU Usage</span>
+                            <span class="stat-value">0%</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Memory</span>
+                            <span class="stat-value">0 GB</span>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <span class="status-badge status-stopped">stopped</span>
+                        <button class="btn-action btn-start">
+                            <i class="fa-solid fa-play"></i> Start
+                        </button>
+                        <button class="btn-icon">
+                            <i class="fa-regular fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="instance-card">
+                    <div class="card-main-info">
+                        <div class="os-icon">
+                            <i class="fa-solid fa-greater-than"></i>_
+                        </div>
+                        <div class="os-details">
+                            <h3>Penetration Testing</h3>
+                            <p>Parrot OS</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card-stats">
+                        <div class="stat-group">
+                            <span class="stat-label">IP Address</span>
+                            <span class="stat-value">192.168.10.53</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Uptime</span>
+                            <span class="stat-value">1d 3h</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">CPU Usage</span>
+                            <span class="stat-value">67%</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Memory</span>
+                            <span class="stat-value">3.2 GB</span>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <span class="status-badge status-running">running</span>
+                        <button class="btn-action btn-stop">
+                            <i class="fa-regular fa-square"></i> Stop
+                        </button>
+                        <button class="btn-icon">
+                            <i class="fa-regular fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="instance-card">
+                    <div class="card-main-info">
+                        <div class="os-icon">
+                            <i class="fa-solid fa-greater-than"></i>_
+                        </div>
+                        <div class="os-details">
+                            <h3>Forensics Analysis</h3>
+                            <p>SIFT Workstation</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card-stats">
+                        <div class="stat-group">
+                            <span class="stat-label">IP Address</span>
+                            <span class="stat-value">192.168.10.54</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Uptime</span>
+                            <span class="stat-value">-</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">CPU Usage</span>
+                            <span class="stat-value">0%</span>
+                        </div>
+                        <div class="stat-group">
+                            <span class="stat-label">Memory</span>
+                            <span class="stat-value">0 GB</span>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <span class="status-badge status-stopped">stopped</span>
+                        <button class="btn-action btn-start">
+                            <i class="fa-solid fa-play"></i> Start
+                        </button>
+                        <button class="btn-icon">
+                            <i class="fa-regular fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+    <script src="labinstance.js"></script>
+</body>
+</html>
