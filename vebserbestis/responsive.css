@@ -1,0 +1,237 @@
+/* ==========================================================================
+   responsive.css — bütün səhifələr üçün ortaq uyğunlaşma qaydaları.
+   Hər səhifənin öz CSS faylından SONRA qoşulur.
+   Böyük ekranda heç nəyi dəyişmir, yalnız ekran daraldıqca işə düşür.
+   ========================================================================== */
+
+/* Padding elementin enini artırmasın (security.css-də bu qayda yox idi,
+   ona görə panellər ekrandan kənara çıxırdı) */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Klaviatura ilə gəzənlər üçün görünən fokus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid #0ea5e9;
+    outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   1200px-dən dar: noutbuk və planşet (üfüqi)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1200px) {
+    /* Dashboard və Threats: 4 kart əvəzinə 2 sütun */
+    .stats-grid,
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Threats və Settings: iki sütunlu bölmələr alt-alta düşür */
+    .alt-melumat,
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Lab Instances: kartın hissələri sığmayanda alt sətrə keçir */
+    .instance-card {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    .card-main-info {
+        width: auto;
+        flex: 1 1 220px;
+    }
+    .card-actions {
+        width: auto;
+    }
+    .card-stats {
+        order: 3;
+        width: 100%;
+        gap: 16px;
+        padding-top: 12px;
+        border-top: 1px solid #1f2937;
+    }
+
+    /* Security: menyu digər səhifələrdəki kimi 260px, yazılar bir az kiçik */
+    .sidebar {
+        width: 260px;
+    }
+    body > .main-content {
+        margin-left: 260px;
+        width: calc(100% - 260px);
+    }
+    .menu a {
+        font-size: 16px;
+        padding: 14px 16px;
+    }
+    .sevinc-container h1 {
+        font-size: 40px;
+    }
+    .sevinc-container p {
+        font-size: 18px;
+    }
+    .score-container h2 {
+        font-size: 48px;
+    }
+    .score-container span {
+        font-size: 20px;
+    }
+    .security-item {
+        width: calc((100% - 45px) / 2);
+    }
+}
+
+/* --------------------------------------------------------------------------
+   768px-dən dar: telefon və planşet (şaquli)
+   Sidebar yuxarı panelə çevrilir, menyu üfüqi sürüşür.
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+    body {
+        display: block;
+        height: auto;
+        overflow: auto;
+    }
+
+    .container,
+    .app-container {
+        display: block;
+        height: auto;
+    }
+
+    .sidebar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        width: 100%;
+        height: auto;
+        padding: 12px 16px;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 10px;
+        border-right: none;
+        border-bottom: 1px solid #1e293b;
+    }
+
+    /* Logo hissəsi yığcam olsun */
+    .sidebar-header,
+    .logo-container {
+        margin: 0;
+        padding: 0;
+        border: none;
+    }
+
+    /* Menyu: bir sətir, lazım olsa barmaqla sürüşdürülür */
+    .nav-menu,
+    .sidebar-nav,
+    .menu {
+        display: flex;
+        flex-direction: row;
+        gap: 6px;
+        margin: 0;
+        padding: 0;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+    .nav-menu::-webkit-scrollbar,
+    .sidebar-nav::-webkit-scrollbar,
+    .menu::-webkit-scrollbar {
+        display: none;
+    }
+    .nav-link,
+    .nav-item,
+    .menu a {
+        flex-shrink: 0;
+        white-space: nowrap;
+        margin: 0;
+        padding: 8px 12px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+    .nav-item.active::before {
+        display: none;
+    }
+
+    /* İstifadəçi bloku telefonda yer tutmasın */
+    .sidebar-footer,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .main-content,
+    body > .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px 16px;
+        overflow: visible;
+    }
+    .container {
+        padding: 0;
+    }
+
+    /* Başlıqlar */
+    .basliq,
+    .content-header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+    .basliq h1,
+    .sevinc-container h1 {
+        font-size: 28px;
+    }
+    .sevinc-container p {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    /* Security bölmələri */
+    .panel {
+        padding: 20px;
+        border-radius: 18px;
+    }
+    .score-container {
+        margin-bottom: 30px;
+    }
+    .security-flex {
+        gap: 24px;
+    }
+    .nezrin-title {
+        font-size: 24px;
+    }
+    .threat,
+    .Vulnerabilities {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 20px 0;
+    }
+    .badge,
+    .cve {
+        margin: 6px 6px 0 0;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   480px-dən dar: kiçik telefon
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+    .stats-grid,
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    .security-item {
+        width: 100%;
+    }
+    .card-stats {
+        flex-wrap: wrap;
+    }
+    .stat-group {
+        width: calc(50% - 8px);
+    }
+    .score-container h2 {
+        font-size: 40px;
+    }
+}

@@ -11,7 +11,7 @@
   });
 
   // 2. Zəiflikləri (Vulnerabilities) yamaqlamaq və həll etmək
-  const patchButton = document.querySelector('.patching-buttun');
+  const patchButton = document.querySelector('.patching-button');
   const pendingButton = document.querySelector('.pending-button');
 
   // Patching düyməsi üçün funksiya
